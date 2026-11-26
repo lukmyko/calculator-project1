@@ -34,7 +34,7 @@ while True:
         print("До побачення!")
         break
 
-    if operation not in ['+', '-', '*', '/', '**, %']:
+    if operation not in ['+', '-', '*', '/', '**', '%']:
             print("Невірна операція!")
             continue
     try:
